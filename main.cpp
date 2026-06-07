@@ -8,7 +8,7 @@ size_t* totalSamples = new size_t;
 std::vector<int16_t> audioBuffer;
 uint32_t dataSize = 0;
 #pragma pack(push, 1)
-// Read only the mandatory top-level RIFF wrapper
+// read only the mandatory top-level RIFF wrapper
 struct RiffContainer {
 	char     chunkID[4];   // "RIFF"
 	uint32_t chunkSize;    // overall file size minus 8
